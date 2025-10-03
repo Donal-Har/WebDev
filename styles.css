@@ -1,0 +1,133 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #fff9f5;
+    color: #2c2c2c;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background: #2f4f4f;
+    color: #fff;
+    padding: 0.5rem 0;
+}
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+.navbar a:hover {
+    background: #556b2f;
+}
+.hero {
+    background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+    color: #fff;
+    text-align: center;
+    padding: 5rem 1rem 3rem 1rem;
+}
+.hero h1 {
+    font-size: 3rem;
+    margin: 0 0 1rem 0;
+    letter-spacing: 2px;
+}
+.intro, .about, .menu, .reservation, .login, .register, .menu-crud {
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 16px rgba(44,44,44,0.07);
+}
+.menu-list {
+    display: grid;
+    gap: 1.5rem;
+}
+.menu-item {
+    border-bottom: 1px solid #ececec;
+    padding-bottom: 1rem;
+}
+.menu-item h2 {
+    margin: 0 0 0.5rem 0;
+}
+.menu-item .price {
+    float: right;
+    color: #2f4f4f;
+    font-weight: bold;
+}
+.menu-item .category {
+    font-size: 0.9rem;
+    color: #888;
+}
+.btn {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.5rem 1.5rem;
+    background: #2f4f4f;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+.btn:hover {
+    background: #556b2f;
+}
+.reservation-form label, .login form label, .register form label, .menu-form label {
+    display: block;
+    margin-bottom: 0.7rem;
+}
+.reservation-form input, .login input, .register input, .menu-form input {
+    width: 100%;
+    padding: 0.4rem;
+    margin-top: 0.2rem;
+    margin-bottom: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.reservation-list {
+    list-style: none;
+    padding: 0;
+}
+.reservation-list li {
+    background: #f6f6f6;
+    margin-bottom: 0.5rem;
+    padding: 0.7rem;
+    border-radius: 4px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+table, th, td {
+    border: 1px solid #e0e0e0;
+}
+th, td {
+    padding: 0.7rem;
+    text-align: left;
+}
+footer {
+    background: #2f4f4f;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    position: relative;
+    bottom: 0;
+    margin-top: 2rem;
+}
+.success {
+    color: #228B22;
+    font-weight: bold;
+}
+.error {
+    color: #B22222;
+    font-weight: bold;
+}
